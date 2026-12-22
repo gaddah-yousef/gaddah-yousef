@@ -1,0 +1,31 @@
+<p align="center">
+  <img src="./assets/signal.svg" width="100%" alt="Yousef Gaddah — Cybersecurity engineering student at ENIM in Rabat. Animated network radar.">
+</p>
+
+I’m a cybersecurity and cloud computing engineering student at **ENIM, Rabat**. I build small networks, collect security events and test whether an analyst can trace an alert back to its source.
+
+[LinkedIn](https://www.linkedin.com/in/yousef-gaddah-b6a165342) · [All repositories](https://github.com/gaddah-yousef?tab=repositories)
+
+## Start here
+
+### [SecureCorp](https://github.com/gaddah-yousef/SecureCorp) · Linux infrastructure & security monitoring
+
+Can a web application firewall block a test request while keeping the intranet available? In my three-VM lab, I verified the HTTP sequence **200 → 403 → 200**, traced the refusal to Wazuh rule **30411** and checked the notification in the local mailbox.
+
+[Web configuration](https://github.com/gaddah-yousef/SecureCorp/tree/main/web) · [Suricata rules](https://github.com/gaddah-yousef/SecureCorp/blob/main/suricata/local.rules) · [Lab checks](https://github.com/gaddah-yousef/SecureCorp/blob/main/services/ACCES.md)
+
+## More projects
+
+| Area | Project | What I worked on |
+| :--- | :--- | :--- |
+| Detection engineering | [SOC-LAB](https://github.com/gaddah-yousef/SOC-LAB) | Correlating Windows endpoint events with network alerts in a segmented lab. |
+| Threat intelligence | [Cyber Threat Intelligence](https://github.com/gaddah-yousef/-PFA-Cyber-Threat-Intelligence) | Processing vulnerability data and prioritizing risks for small businesses. |
+| IoT security | [Smart Hospital](https://github.com/gaddah-yousef/-Smart-Hospital-SIEM) | Monitoring connected medical devices in a simulated hospital network. |
+| Automation | [n8n Security Audit](https://github.com/gaddah-yousef/-n8n-security-audit) | Automating repository checks for secrets and configuration issues. |
+| Application security | [YGscan](https://github.com/gaddah-yousef/YGscan) | Building a modular Python scanner for authorized web security assessments. |
+
+## Tools I use
+
+- **Investigations** · Wazuh, Splunk, Sysmon, Suricata, Zeek
+- **Infrastructure** · Linux, Active Directory, WireGuard, Docker, AWS, Azure
+- **Development & monitoring** · Python, Bash, FastAPI, GitHub Actions, Prometheus, Grafana

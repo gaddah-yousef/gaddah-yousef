@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 306" width="1100" height="306">
+<title>Yousef Gaddah | Cybersecurity</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#08152a"/><stop offset="1" stop-color="#0b3342"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#54ffcf" stop-opacity=".38"/><stop offset="1" stop-color="#54ffcf" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#71d9f5" opacity=".12"/></pattern>
+<style>
+text{font-family:Arial,sans-serif;fill:#edfaff}.mono{font-family:Consolas,monospace;fill:#6fefd1;letter-spacing:2px}
+.sweep{animation:scan 8s linear infinite}.dot{animation:pulse 3s ease-in-out infinite}
+@keyframes scan{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.22}}
+@media(prefers-reduced-motion:reduce){.sweep,.dot{animation:none}}
+</style></defs>
+<rect width="1100" height="306" rx="18" fill="url(#bg)"/>
+<rect width="1100" height="306" rx="18" fill="url(#grid)"/>
+<path stroke="#6fefd1" stroke-width="4" d="M54 56h40"/>
+<text x="110" y="62" class="mono" font-size="17">ENIM  /  RABAT, MOROCCO</text>
+<text x="49" y="143" font-size="74" font-weight="700" letter-spacing="-3">Yousef Gaddah</text>
+<text x="54" y="191" font-size="26">Cybersecurity Engineering Student</text>
+<text x="54" y="251" class="mono" font-size="16">DETECTION  /  INFRASTRUCTURE  /  CLOUD</text>
+<g transform="translate(890 153)">
+<g fill="none" stroke="#53cabb" opacity=".52"><circle r="126" stroke-dasharray="2 6" stroke-width="5"/><circle r="115"/><circle r="78"/><circle r="40"/><path d="M-144 0H144 M0 -144V144 M-81 -81L81 81 M-81 81L81 -81" opacity=".45"/></g>
+<g class="sweep"><path fill="url(#beam)" d="M0 0L58 -99A115 115 0 0 1 115 0Z"/><path d="M0 0H115" stroke="#7fffe0" stroke-width="2"/></g>
+<path d="M-78 -42L-34 60 0 0 49 -62 80 37 -34 60" stroke="#88dcf7" stroke-dasharray="3 5" opacity=".6" fill="none"/>
+<g fill="#78ffda"><circle r="5"/><circle cx="-78" cy="-42" r="5"/><circle cx="49" cy="-62" r="5"/><circle cx="80" cy="37" r="5"/></g>
+<circle cx="-34" cy="60" r="6" fill="#ffbf70"/><circle class="dot" cx="-34" cy="60" r="14" fill="none" stroke="#ffbf70" stroke-width="2"/>
+</g></svg>
