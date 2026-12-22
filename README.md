@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="./assets/signal.svg" width="100%" alt="Yousef Gaddah â€” Cybersecurity engineering student at ENIM in Rabat. Animated network radar.">
+  <img src="./assets/signal.svg" width="100%" alt="Yousef Gaddah — Cybersecurity engineering student at ENIM in Rabat. Animated network radar.">
 </p>
 
-Iâ€™m a cybersecurity and cloud computing engineering student at **ENIM, Rabat**. I build small networks, collect security events and test whether an analyst can trace an alert back to its source.
+I’m a cybersecurity and cloud computing engineering student at **ENIM, Rabat**. I build small networks, collect security events and test whether an analyst can trace an alert back to its source.
 
-[LinkedIn](https://www.linkedin.com/in/yousef-gaddah-b6a165342) Â· [All repositories](https://github.com/gaddah-yousef?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/yousef-gaddah-b6a165342) · [All repositories](https://github.com/gaddah-yousef?tab=repositories)
 
 ## Start here
 
-### [SecureCorp](https://github.com/gaddah-yousef/SecureCorp) Â· Linux infrastructure & security monitoring
+### [SecureCorp](https://github.com/gaddah-yousef/SecureCorp) · Linux infrastructure & security monitoring
 
 <img src="./assets/securecorp.gif" width="100%" alt="SecureCorp lab replay. A rotating 3D network sphere accompanies the path from a ModSecurity HTTP 403 to Wazuh rule 30411 and a local Postfix notification.">
 
-Can a web application firewall block a test request while keeping the intranet available? In my three-VM lab, I verified the HTTP sequence **200 â†’ 403 â†’ 200**, traced the refusal to Wazuh rule **30411** and checked the notification in the local mailbox.
+Can a web application firewall block a test request while keeping the intranet available? In my three-VM lab, I verified the HTTP sequence **200 → 403 → 200**, traced the refusal to Wazuh rule **30411** and checked the notification in the local mailbox.
 
-[Web configuration](https://github.com/gaddah-yousef/SecureCorp/tree/main/web) Â· [Suricata rules](https://github.com/gaddah-yousef/SecureCorp/blob/main/suricata/local.rules) Â· [Lab checks](https://github.com/gaddah-yousef/SecureCorp/blob/main/services/ACCES.md)
+[Web configuration](https://github.com/gaddah-yousef/SecureCorp/tree/main/web) · [Suricata rules](https://github.com/gaddah-yousef/SecureCorp/blob/main/suricata/local.rules) · [Lab checks](https://github.com/gaddah-yousef/SecureCorp/blob/main/services/ACCES.md)
 
 <details>
 <summary><b>Investigate the alert</b> · Evidence from the lab</summary>
@@ -44,6 +44,6 @@ The DNS and web tests ran independently. Only the web denial triggered this emai
 
 ## Tools I use
 
-- **Investigations** Â· Wazuh, Splunk, Sysmon, Suricata, Zeek
-- **Infrastructure** Â· Linux, Active Directory, WireGuard, Docker, AWS, Azure
-- **Development & monitoring** Â· Python, Bash, FastAPI, GitHub Actions, Prometheus, Grafana
+- **Investigations** · Wazuh, Splunk, Sysmon, Suricata, Zeek
+- **Infrastructure** · Linux, Active Directory, WireGuard, Docker, AWS, Azure
+- **Development & monitoring** · Python, Bash, FastAPI, GitHub Actions, Prometheus, Grafana
